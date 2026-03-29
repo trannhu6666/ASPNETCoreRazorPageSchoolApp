@@ -1,0 +1,777 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\instructors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\instructors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\enrollments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\enrollments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\departments\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\departments\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\models\\schoolcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:models\\schoolcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|c:\\users\\admin\\source\\repos\\schoolappcore\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{640915FE-C80E-4315-8EC6-C95D7CBE6C4B}|SchoolAppCore.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Instructors\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:38.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Instructors\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:38.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Instructors\\Details.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:38.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:58:53.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Models\\Department.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\Department.cs",
+              "RelativeToolTip": "Models\\Department.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:58:55.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\Enrollment.cs",
+              "RelativeToolTip": "Models\\Enrollment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:58:57.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Instructors\\Delete.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:38.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Instructors\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:38.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Details.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Instructors\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:38.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Instructors\\Edit.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:38.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Instructors\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:38.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Instructors\\Create.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:37.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Instructors\\Create.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Instructors\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Instructors\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:37.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Enrollments\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:14.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Enrollments\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:14.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Enrollments\\Delete.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:14.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Enrollments\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:14.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Enrollments\\Details.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:14.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Details.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Enrollments\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:14.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Enrollments\\Edit.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:14.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Enrollments\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:13.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Enrollments\\Create.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:05:13.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\Create.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Enrollments\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Enrollments\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:05:13.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Students\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Students\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:03:35.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Students\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:03:35.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Students\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Students\\Delete.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:03:34.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Students\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Students\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:03:34.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Students\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Students\\Details.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:03:34.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Create.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Departments\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:01:35.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Students\\Details.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Students\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:03:34.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Students\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Students\\Edit.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:03:34.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Students\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Students\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:03:34.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Students\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Students\\Create.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:03:34.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Students\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Students\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:03:34.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Departments\\Index.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:01:36.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Departments\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:01:36.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Departments\\Delete.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:01:36.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Departments\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:01:35.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Departments\\Details.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:01:35.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Details.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Departments\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:01:35.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Departments\\Edit.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:01:35.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Departments\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T04:01:35.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Departments\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Departments\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Departments\\Create.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:01:35.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAcAAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:52:50.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SchoolContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\SchoolContext.cs",
+              "RelativeDocumentMoniker": "Models\\SchoolContext.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Models\\SchoolContext.cs",
+              "RelativeToolTip": "Models\\SchoolContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:10:40.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-25T03:07:11.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\SchoolAppCore\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T03:06:11.513Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
